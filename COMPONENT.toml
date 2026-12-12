@@ -1,0 +1,17 @@
+[component]
+name = "SigmaOS-rm"
+tier = 2
+stability = "stable"
+language = "rust"
+license = "GPL-3.0-or-later"
+description = "rm(1)-compatible file remover"
+upstream = []
+
+[contract]
+provides = ["rm"]
+depends_on = []
+
+[maturity]
+status = "Implemented"
+test_evidence = "cargo test"
+next_milestone = "Maintained"
