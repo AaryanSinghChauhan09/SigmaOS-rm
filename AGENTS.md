@@ -23,3 +23,7 @@ cargo fmt --check
 ## Component notes
 
 - rm(1)-compatible file remover
+
+## Repository Skill
+
+- Read `.agents/skills/sigmaos-rm-maintenance/SKILL.md` before changing code, tests, manifests, or documentation.
