@@ -1,6 +1,6 @@
 ---
 name: sigmaos-rm-maintenance
-description: Maintain SigmaOS-rm (system): rm(1)-compatible file remover
+description: "Maintain SigmaOS-rm (system): rm(1)-compatible file remover"
 ---
 
 # SigmaOS-rm Maintenance & Parity Skill
